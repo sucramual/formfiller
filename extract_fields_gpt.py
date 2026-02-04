@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Form Field Extractor using GPT-4o-mini with Structured Outputs
+Form Field Extractor using GPT with Structured Outputs
 
 Extracts form fields from PDF/image documents using OpenAI's vision models
 with structured JSON output.
@@ -304,7 +304,6 @@ def save_to_json(
             'extraction_timestamp': datetime.now().isoformat(),
             'total_fields': len(fields_data),
             'model': model,
-            'extractor': 'gpt4o-structured-output',
             'version': '1.0.0'
         },
         'fields': fields_data
@@ -484,7 +483,7 @@ def main():
 
     if args.verbose:
         print("=" * 60)
-        print("GPT-4o Form Field Extractor (Structured Outputs)")
+        print("GPT Form Field Extractor (Structured Outputs)")
         print("=" * 60)
         print(f"Model: {args.model}\n")
 

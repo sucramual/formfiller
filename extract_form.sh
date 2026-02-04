@@ -108,7 +108,7 @@ echo -e "${GREEN}Extracting form fields from: $(basename "$DOCUMENT")${NC}"
 echo -e "Model: ${YELLOW}$MODEL${NC}"
 echo ""
 
-"$SCRIPT_DIR/extract_fields_gpt4o.py" \
+"$SCRIPT_DIR/extract_fields_gpt.py" \
     "$DOCUMENT" \
     --model "$MODEL" \
     $PAGES_FLAG \
